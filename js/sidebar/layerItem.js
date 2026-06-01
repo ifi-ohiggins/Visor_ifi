@@ -352,7 +352,7 @@ export function crearElementoCapa(capaNombre, temaKey, temaConfig, temasConfig, 
         e.stopPropagation();
         closeMenu();
 
-        import('/js/utils/layerUtils.js').then(module => {
+        import('../utils/layerUtils.js').then(module => {
           module.toggleClusterMode(capaNombre, temaKey, temasConfig).then(() => {
             const newMode = appState.layers.clusterMode.get(capaNombre);
             const heatmapMode = appState.layers.heatmapMode.get(capaNombre);
@@ -371,7 +371,7 @@ export function crearElementoCapa(capaNombre, temaKey, temaConfig, temasConfig, 
         e.stopPropagation();
         closeMenu();
 
-        import('/js/utils/layerUtils.js').then(module => {
+        import('../utils/layerUtils.js').then(module => {
           module.toggleHeatmapMode(capaNombre, temaKey, temasConfig).then(() => {
             const newMode = appState.layers.heatmapMode.get(capaNombre);
             const clusterMode = appState.layers.clusterMode.get(capaNombre);
@@ -419,7 +419,7 @@ export function crearElementoCapa(capaNombre, temaKey, temaConfig, temasConfig, 
       }
 
       if (checkbox.checked && appState.layers.loaded.has(capaNombre)) {
-        import('/js/utils/layerUtils.js').then(module => {
+        import('../utils/layerUtils.js').then(module => {
           module.updateLayerFilter(capaNombre);
         });
       }

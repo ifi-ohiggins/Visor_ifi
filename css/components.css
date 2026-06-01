@@ -656,7 +656,7 @@
   height: 26px !important;
   border-radius: var(--border-radius-sm) !important;
   flex-shrink: 0 !important;
-  background: #F5F6F8 !important;
+  background: var(--bg-surface-2) !important;
   border: none !important;
   color: var(--text-secondary) !important;
   margin-left: auto !important;
@@ -884,7 +884,7 @@
   height: 26px;
   border-radius: var(--border-radius-sm);
   color: var(--text-secondary);
-  background: #F5F6F8;
+  background: var(--bg-surface-2);
   border: none;
   flex-shrink: 0;
   transition: var(--transition-fast);

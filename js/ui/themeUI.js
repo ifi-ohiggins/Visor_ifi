@@ -53,7 +53,7 @@ export function initThemeUI() {
   // TEMA OSCURO/CLARO
   const themeToggle = document.getElementById('themeToggle');
   const htmlElement = document.documentElement;
-  const savedTheme = localStorage.getItem('woll-theme') || 'dark';
+  const savedTheme = localStorage.getItem('woll-theme') || 'light';
   htmlElement.setAttribute('data-theme', savedTheme);
   updateThemeIcon(savedTheme);
 

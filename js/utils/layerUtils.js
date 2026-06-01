@@ -185,7 +185,7 @@ function createHeatmapLayer(data, configCapa, capaNombre) {
 
     if (geomType === 'Point') {
       const coords = feature.geometry.coordinates;
-      points.push({ lat: coords[1], lng: coords[0], intensity });
+      points.push([coords[1], coords[0], intensity]);
     } else if (geomType === 'LineString') {
       const coords = feature.geometry.coordinates;
       if (coords.length >= 2) {
@@ -202,11 +202,11 @@ function createHeatmapLayer(data, configCapa, capaNombre) {
           const steps = Math.max(1, Math.round((segs[i] / totalLen) * SAMPLES_PER_LINE));
           for (let s = 0; s < steps; s++) {
             const t = steps > 1 ? s / steps : 0;
-            points.push({
-              lat: coords[i][1] + (coords[i+1][1] - coords[i][1]) * t,
-              lng: coords[i][0] + (coords[i+1][0] - coords[i][0]) * t,
-              intensity: 1.0
-            });
+            points.push([
+              coords[i][1] + (coords[i+1][1] - coords[i][1]) * t,
+              coords[i][0] + (coords[i+1][0] - coords[i][0]) * t,
+              1.0
+            ]);
           }
         }
       }
@@ -226,11 +226,11 @@ function createHeatmapLayer(data, configCapa, capaNombre) {
             const steps = Math.max(1, Math.round((segs[i] / totalLen) * SAMPLES_PER_LINE));
             for (let s = 0; s < steps; s++) {
               const t = steps > 1 ? s / steps : 0;
-              points.push({
-                lat: lineCoords[i][1] + (lineCoords[i+1][1] - lineCoords[i][1]) * t,
-                lng: lineCoords[i][0] + (lineCoords[i+1][0] - lineCoords[i][0]) * t,
-                intensity: 1.0
-              });
+              points.push([
+                lineCoords[i][1] + (lineCoords[i+1][1] - lineCoords[i][1]) * t,
+                lineCoords[i][0] + (lineCoords[i+1][0] - lineCoords[i][0]) * t,
+                1.0
+              ]);
             }
           }
         }
