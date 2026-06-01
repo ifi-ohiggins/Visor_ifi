@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "energia_potencial_geotermico",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 23, "OBJECTID": 23, "Nombre_Con": "Tinguiririca", "Región": "O'higgins", "Pot_Max_MW": 200, "Shape__Area": 0.00083673704380228325, "Shape__Length": 0.11054485853984425, "Origen Data": "Visor de Capas del Ministerio de Energia, IDE Energia, disponible en https://ide-energia.minenergia.cl/portal/apps/webappviewer/index.html?id=5c526a138b1449458e0667b2235d2b19", "Link Informe": "https://energia.gob.cl/sites/default/files/documentos/mine-2021_identificacion_y_cuantificacion_de_potenciales_de_energias_renovables_v2.pdf" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ -70.384314710999945, -34.854827737999983, 0.0 ], [ -70.375554579999971, -34.852523576999943, 0.0 ], [ -70.369267646999958, -34.856437399999948, 0.0 ], [ -70.367603401999986, -34.862926492999975, 0.0 ], [ -70.371572783999966, -34.86932066199995, 0.0 ], [ -70.375793715999976, -34.879242628999975, 0.0 ], [ -70.382437390999939, -34.88660686999998, 0.0 ], [ -70.388000385999987, -34.890454832999978, 0.0 ], [ -70.394257585999981, -34.88878862699994, 0.0 ], [ -70.40048227799997, -34.885763828999984, 0.0 ], [ -70.403178728999933, -34.880758661999948, 0.0 ], [ -70.40178134699994, -34.874393371999929, 0.0 ], [ -70.399772138999936, -34.870144248999964, 0.0 ], [ -70.393696879999936, -34.862289984999961, 0.0 ], [ -70.388931514999967, -34.857200040999942, 0.0 ], [ -70.384314710999945, -34.854827737999983, 0.0 ] ] ] ] } }
+]
+}

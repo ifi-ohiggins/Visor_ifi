@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "energia_bioenergia",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 13, "OBJECTID": 108, "ID_GE_BIO": 26, "NOMBRE": "ENERGIA PACIFICO", "PROPIEDAD": "ENERGIA PACIFICO S.A.", "TIPO": "BIOENERGIA", "MEDIO_GENE": " ", "COMBUSTIBL": "BIOMASA", "POTENCIAMW": 14.3052, "UNIDADES": 1, "RCA": "140/2008", "SIST_ELECT": "SEN", "ESTADO": "OPERATIVA", "F_OPERACIO": "2014-03-31T21:00:00", "COORD_ESTE": 343191.0, "COORD_NORT": 6238577.0, "HUSO": "19 SUR", "DATUM": "WGS 1984", "REGION": "06", "PROVINCIA": "061", "COMUNA": "06110", "FUENTE_BAS": "CNE", "FECH_CREA": "2014-12-09T21:00:00", "FECH_ACT": "2025-06-29T20:00:00", "Origen Data": "Visor de Capas del Ministerio de Energia, IDE Energia, disponible en https://ide-energia.minenergia.cl/portal/apps/webappviewer/index.html?id=5c526a138b1449458e0667b2235d2b19" }, "geometry": { "type": "Point", "coordinates": [ -70.697567406999951, -33.981677286999968 ] } },
+{ "type": "Feature", "properties": { "fid": 26, "OBJECTID": 121, "ID_GE_BIO": 51, "NOMBRE": "TAMM", "PROPIEDAD": "ROBERTO TAMM Y CIA. LTDA.", "TIPO": "BIOENERGIA", "MEDIO_GENE": "PMGD", "COMBUSTIBL": "BIOGAS", "POTENCIAMW": 0.1815, "UNIDADES": 1, "RCA": "NO APLICA", "SIST_ELECT": "SEN", "ESTADO": "OPERATIVA", "F_OPERACIO": "2013-03-10T21:00:00", "COORD_ESTE": 323175.0, "COORD_NORT": 6161700.0, "HUSO": "19 SUR", "DATUM": "WGS 1984", "REGION": "06", "PROVINCIA": "063", "COMUNA": "06303", "FUENTE_BAS": "CNE", "FECH_CREA": "2014-12-09T21:00:00", "FECH_ACT": "2025-06-29T20:00:00", "Origen Data": "Visor de Capas del Ministerio de Energia, IDE Energia, disponible en https://ide-energia.minenergia.cl/portal/apps/webappviewer/index.html?id=5c526a138b1449458e0667b2235d2b19" }, "geometry": { "type": "Point", "coordinates": [ -70.929959541999949, -34.671417219999967 ] } }
+]
+}

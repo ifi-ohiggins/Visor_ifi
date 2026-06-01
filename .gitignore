@@ -1,0 +1,12 @@
+geojson/agricultura_variedad_fruticolas.geojson
+geojson/energia_linea_media_transmision.geojson
+QWEN.md
+.vscode/
+node_modules/
+.eslintrc.json
+.eslintignore
+.eslint.js
+package-lock.json
+package.json
+AGENTS.md
+session_export.md
